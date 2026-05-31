@@ -1,0 +1,14 @@
+C:\Users\mommy\OneDrive\Рабочий стол\Скуник\Теории алгоритмов\Лаба 5-6\bin\Debug\net9.0\Лаба 5-6.exe
+C:\Users\mommy\OneDrive\Рабочий стол\Скуник\Теории алгоритмов\Лаба 5-6\bin\Debug\net9.0\Лаба 5-6.deps.json
+C:\Users\mommy\OneDrive\Рабочий стол\Скуник\Теории алгоритмов\Лаба 5-6\bin\Debug\net9.0\Лаба 5-6.runtimeconfig.json
+C:\Users\mommy\OneDrive\Рабочий стол\Скуник\Теории алгоритмов\Лаба 5-6\bin\Debug\net9.0\Лаба 5-6.dll
+C:\Users\mommy\OneDrive\Рабочий стол\Скуник\Теории алгоритмов\Лаба 5-6\bin\Debug\net9.0\Лаба 5-6.pdb
+C:\Users\mommy\OneDrive\Рабочий стол\Скуник\Теории алгоритмов\Лаба 5-6\obj\Debug\net9.0\Лаба 5-6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mommy\OneDrive\Рабочий стол\Скуник\Теории алгоритмов\Лаба 5-6\obj\Debug\net9.0\Лаба 5-6.AssemblyInfoInputs.cache
+C:\Users\mommy\OneDrive\Рабочий стол\Скуник\Теории алгоритмов\Лаба 5-6\obj\Debug\net9.0\Лаба 5-6.AssemblyInfo.cs
+C:\Users\mommy\OneDrive\Рабочий стол\Скуник\Теории алгоритмов\Лаба 5-6\obj\Debug\net9.0\Лаба 5-6.csproj.CoreCompileInputs.cache
+C:\Users\mommy\OneDrive\Рабочий стол\Скуник\Теории алгоритмов\Лаба 5-6\obj\Debug\net9.0\Лаба 5-6.dll
+C:\Users\mommy\OneDrive\Рабочий стол\Скуник\Теории алгоритмов\Лаба 5-6\obj\Debug\net9.0\refint\Лаба 5-6.dll
+C:\Users\mommy\OneDrive\Рабочий стол\Скуник\Теории алгоритмов\Лаба 5-6\obj\Debug\net9.0\Лаба 5-6.pdb
+C:\Users\mommy\OneDrive\Рабочий стол\Скуник\Теории алгоритмов\Лаба 5-6\obj\Debug\net9.0\Лаба 5-6.genruntimeconfig.cache
+C:\Users\mommy\OneDrive\Рабочий стол\Скуник\Теории алгоритмов\Лаба 5-6\obj\Debug\net9.0\ref\Лаба 5-6.dll
